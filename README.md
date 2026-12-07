@@ -30,11 +30,10 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 <h2>Installation Steps</h2>
 
+<p> 1st step. You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create-> virtual machine. 
+<img width="1949" height="1271" alt="image" src="https://github.com/user-attachments/assets/93cd93f8-f2b3-4be7-bc45-d339f21c7e39" />
 <p>
-<img width="1946" height="1272" alt="image" src="https://github.com/user-attachments/assets/2cbadff2-950c-4e86-9e1a-c8fdf0a44c90" />
-</p>
-<p>
-1st step. You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create-> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
+Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
 </p>
 <br />
 

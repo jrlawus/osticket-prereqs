@@ -78,21 +78,21 @@ Installation files: (google drive link)
 [[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
 <img width="1194" height="803" alt="image" src="https://github.com/user-attachments/assets/6593a4ff-9a94-4343-ac21-8d03836e4b3d" />
 </p>
-<p>
+<p>PHP Manager download
 <img width="1125" height="637" alt="image" src="https://github.com/user-attachments/assets/d8743e99-de2b-44b3-8580-164677d759c0" />
 
-</p>
-<br />
+</p>Rewrite Module download
 <img width="1117" height="628" alt="image" src="https://github.com/user-attachments/assets/5ad98565-b8f6-42ab-ac53-7ba97462ecab" />
 
-Create a PHP directory
-Go to the download files from google drive and unzip the php 7.3.8 folder
+<p>Create a PHP directory
+<p>Create a folder in the C Drive called PHP. Go to the download files from google drive and unzip the php 7.3.8 folder into this newly created PHP folder
 <img width="1116" height="628" alt="image" src="https://github.com/user-attachments/assets/46b858c5-adbe-490b-9ff2-5c7058659015" />
 </p>
 <img width="1122" height="630" alt="image" src="https://github.com/user-attachments/assets/c2a9ed01-1eee-4ffa-965d-d0b732e68ddc" />
 
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<p>VC redist file download
+<img width="1355" height="609" alt="image" src="https://github.com/user-attachments/assets/6d04cbbd-ebca-476b-964a-05bfa0b0ab9a" />
+
 </p>
 <p>
   

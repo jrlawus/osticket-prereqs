@@ -103,22 +103,26 @@ Installation files: (google drive link)
   
 </p>6) Open up Internet Information Services (IIS) Manager
 Type IIS in the search bar at the bottom of the screen
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p><img width="1737" height="893" alt="image" src="https://github.com/user-attachments/assets/c00c18c3-0b0f-4e92-a6ec-5abb7c1cae9b" />
 
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
+<p>7)Register PHP within IIS
+Hover over to PHP Manager, regisyter new PHP version, then browse over to PHP folder in your C drive made earlier.
+<img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/1c446207-3844-4420-99fd-5aff019bd8e9" />
 
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<p>Open the application file php-cgi
+<img width="1899" height="1131" alt="image" src="https://github.com/user-attachments/assets/d1311297-152e-477e-999c-66c2fa65f2df" />
+<img width="1914" height="1010" alt="image" src="https://github.com/user-attachments/assets/475182ea-9d60-41b2-bb30-2cbca00bc5bb" />
+
+
+<p>8) Reload IIS
+Stop and start the server by right clicking on osTicket-vm
+<img width="1902" height="1008" alt="image" src="https://github.com/user-attachments/assets/073c3169-e683-4b27-8e78-49a472c9d66f" />
+<img width="1896" height="1013" alt="image" src="https://github.com/user-attachments/assets/bc4229b9-8289-4d03-b2a9-4f00a89ce8f1" />
+
 </p>
-<p>
+<p>9) Install osTicket
+Go to the installation files folder in the google drive and go to osTicket folder and extract all
+ 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 </p>
 <br />

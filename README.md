@@ -61,7 +61,7 @@ Installation files: (google drive link)
 </p>
 <br />
 
-<p> When you check CGI you will now be able to host a webpage on your own network. In order to confirm this, type 127.0.0.1 into your web browser. You should see this webpage show up.
+<p> With CGI enabled, you will now be able to host a webpage on your own network. In order to confirm this, type 127.0.0.1 into your web browser. You should see this webpage show up.
 <img width="1269" height="1355" alt="image" src="https://github.com/user-attachments/assets/20edbb12-bc80-4a4b-8068-5be7a62137d9" />
 </p>
 <p>

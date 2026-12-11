@@ -40,6 +40,7 @@ Open the remote desktop connection application and connect to your newly created
 </p>
 <br />
 
+
 3) Install / Enable Internet Information Services (IIS), with CGI enabled
 In the VM, type in the bottom search bar, "control panel", and click "open"
 <img width="1055" height="952" alt="image" src="https://github.com/user-attachments/assets/76240be0-c60b-4f52-a9dd-8c3978205120" />

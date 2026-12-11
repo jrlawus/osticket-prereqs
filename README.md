@@ -25,10 +25,9 @@ Installation files: (google drive link)
 
 <h2>Installation Steps</h2>
 
-<p> 1) You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create -> virtual machine. 
+<p> 1) You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
 <img width="1949" height="1271" alt="image" src="https://github.com/user-attachments/assets/93cd93f8-f2b3-4be7-bc45-d339f21c7e39" />
 <p>
-Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
 </p>
 <br />
 
@@ -39,43 +38,39 @@ Fill in a resource group name, VM name, region, image, & size. For image, slect 
 </p>
 <br />
 
-<p>
+3) In the VM, type in the bottom search bar, "control panel", and click "open"
 <img width="1055" height="952" alt="image" src="https://github.com/user-attachments/assets/76240be0-c60b-4f52-a9dd-8c3978205120" />
 </p>
+
 <p>
-3) in the VM, type in the bottom search bar, "control panel", and click "open"
+<img width="1220" height="727" alt="image" src="https://github.com/user-attachments/assets/9d25d367-5f51-4dc8-b760-2791e76d9c2e" />
+</p>
+<p>
+Click "Programs"
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1159" height="684" alt="image" src="https://github.com/user-attachments/assets/d710cb0d-c023-4b1c-abce-ecf7fe8cec2a" />
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
-</p>
-<br />
-
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Click "Turn windows features off" 
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1215" height="688" alt="image" src="https://github.com/user-attachments/assets/f71e2089-4b49-4aa5-b77a-916094e16d7c" />
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Hover over and click on "Internet Information Services", double click on "World Wide Web Services", "Application Development Features", and check the box to the left of "CGI"
 </p>
 <br />
 
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="1269" height="1355" alt="image" src="https://github.com/user-attachments/assets/20edbb12-bc80-4a4b-8068-5be7a62137d9" />
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+When you check CGI you will now be able to host a webpage on your own network. In order to confirm this, type 127.0.0.1 into your web browser. You should see this webpage show up.
 </p>
 <br />
 

@@ -26,7 +26,7 @@ Installation files: (google drive link)
 <h2>Installation Steps</h2>
 
 1) Create a Virtual Machine (VM)
-You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
+<p>You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, slect Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER. Click review and create at the bottom of the page.
 <img width="1949" height="1271" alt="image" src="https://github.com/user-attachments/assets/93cd93f8-f2b3-4be7-bc45-d339f21c7e39" />
 <p>
 </p>
@@ -36,10 +36,6 @@ You will need to create a virtual machine (VM) in your Microsoft Azure account. 
 <p>Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
 <p><img width="2146" height="778" alt="image" src="https://github.com/user-attachments/assets/a4e1d499-919c-4d19-9d36-4d1d580b5132" />
 </p>
-<p>
-
-</p>
-
 
 3) Install / Enable Internet Information Services (IIS), with CGI enabled
 <p>In the VM, type in the bottom search bar, "control panel", and click "open"

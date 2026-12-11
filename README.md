@@ -38,7 +38,6 @@ You will need to create a virtual machine (VM) in your Microsoft Azure account. 
 2) Access your VM through the Remote Desktop Connection Application
 Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
 </p>
-<br />
 
 
 3) Install / Enable Internet Information Services (IIS), with CGI enabled

@@ -94,15 +94,22 @@ Installation files: (google drive link)
 <img width="1355" height="609" alt="image" src="https://github.com/user-attachments/assets/6d04cbbd-ebca-476b-964a-05bfa0b0ab9a" />
 
 </p>
-<p>
+
+<p>mySQL file download process
+<img width="1373" height="629" alt="image" src="https://github.com/user-attachments/assets/01e1b7e2-18e3-45fa-9fa6-ffa3cc9fd36a" />
+<img width="1125" height="840" alt="image" src="https://github.com/user-attachments/assets/2032602d-8e7f-4d84-b87e-bd170a5d4d29" />
+<img width="1127" height="842" alt="image" src="https://github.com/user-attachments/assets/c2aef7b1-4f52-45c7-b3de-67372da609f1" />
+
   
-</p>
+</p>6) Open up Internet Information Services (IIS) Manager
+Type IIS in the search bar at the bottom of the screen
 </p>
 <br />
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
+</p><img width="1737" height="893" alt="image" src="https://github.com/user-attachments/assets/c00c18c3-0b0f-4e92-a6ec-5abb7c1cae9b" />
+
 <p>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 </p>

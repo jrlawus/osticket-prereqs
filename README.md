@@ -156,5 +156,39 @@ Stop and start the server by right clicking on osTicket-vm
 
   
 <p>12) Rename: ost-config.php
-From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
-To: C:\inetpub\wwwroot\osTicket\include\ost-config.php
+<p>From: C:\inetpub\wwwroot\osTicket\include\ost-sampleconfig.php
+<p>To: C:\inetpub\wwwroot\osTicket\include\ost-config.php
+<img width="1121" height="629" alt="image" src="https://github.com/user-attachments/assets/76f1c1c8-0a47-4704-9a50-c45f6d797d2a" />
+<br />
+
+<p>13) Assign Permissions: ost-config.php
+<p>Disable inheritance -> Remove All
+<p>New Permissions -> Everyone -> All
+<img width="758" height="520" alt="image" src="https://github.com/user-attachments/assets/c3c1b4a3-72f1-4913-91bd-2c2b15aaf9c4" />
+<img width="908" height="589" alt="image" src="https://github.com/user-attachments/assets/267d65c6-aca0-4dad-b8e9-816d5955f50f" />
+<img width="762" height="512" alt="image" src="https://github.com/user-attachments/assets/eb8e81bb-95d8-42a6-b347-99489332c89f" />
+<br />
+  
+<p>14) Continue Setting up osTicket in the browser (click Continue)
+<p>Name Helpdesk
+<p>Default email (receives email from customers)
+<img width="1244" height="1352" alt="image" src="https://github.com/user-attachments/assets/0a2178c2-af3d-49c6-a1d9-6158f07235c7" />
+<br />
+
+<p>15) From the “osTicket-Installation-Files” folder, install HeidiSQL.
+<p>Open Heidi SQL
+<p>Create a new session, root/root
+<p>Connect to the session
+<p>Create a database called “osTicket”
+<img width="1419" height="658" alt="image" src="https://github.com/user-attachments/assets/b769439f-d8ca-45db-b52a-2cd7d78a4b48" />
+<img width="680" height="484" alt="image" src="https://github.com/user-attachments/assets/7da5b1cd-310c-4379-8838-b604842a33bd" />
+<img width="928" height="585" alt="image" src="https://github.com/user-attachments/assets/1e840e05-051e-44e8-9876-f70b3671b40c" />
+<br />
+  
+<p>16) Continue Setting up osTicket in the browser
+<p>MySQL Database: osTicket
+<p>MySQL Username: root
+<p>MySQL Password: root
+<p>Click “Install Now!”
+<img width="1243" height="1346" alt="image" src="https://github.com/user-attachments/assets/d40a7c0b-bb92-4e1a-b2ae-578fbae32946" />
+<img width="1235" height="1350" alt="image" src="https://github.com/user-attachments/assets/6f5445bd-815f-44bf-8443-70c22f770381" />

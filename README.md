@@ -69,7 +69,12 @@ Installation files: (google drive link)
 </p>
 <br />
 
-<p> 4) Download / Install PHP Manager for IIS and Rewrite Module
+<p> 4) Download / Install various files from google drive
+  - PHP Manager for IIS 
+  - Rewrite Module
+  - PHP 7.3.8 (unzip)
+  - VC redist
+  - mySQL
 [[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
 <img width="1194" height="803" alt="image" src="https://github.com/user-attachments/assets/6593a4ff-9a94-4343-ac21-8d03836e4b3d" />
 </p>
@@ -80,16 +85,18 @@ Installation files: (google drive link)
 <br />
 <img width="1117" height="628" alt="image" src="https://github.com/user-attachments/assets/5ad98565-b8f6-42ab-ac53-7ba97462ecab" />
 
-<p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Create a PHP directory
+Go to the download files from google drive and unzip the php 7.3.8 folder
+<img width="1116" height="628" alt="image" src="https://github.com/user-attachments/assets/46b858c5-adbe-490b-9ff2-5c7058659015" />
 </p>
-<br />
+<img width="1122" height="630" alt="image" src="https://github.com/user-attachments/assets/c2a9ed01-1eee-4ffa-965d-d0b732e68ddc" />
 
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  
+</p>
 </p>
 <br />
 

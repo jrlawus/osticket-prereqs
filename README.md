@@ -33,7 +33,7 @@ You will need to create a virtual machine (VM) in your Microsoft Azure account. 
 <br />
 
 2) Access your VM through the Remote Desktop Connection Application
-<p> Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
+<p>Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
 <p><img width="2146" height="778" alt="image" src="https://github.com/user-attachments/assets/a4e1d499-919c-4d19-9d36-4d1d580b5132" />
 </p>
 <p>

@@ -74,13 +74,12 @@ Installation files: (google drive link)
 <img width="1194" height="803" alt="image" src="https://github.com/user-attachments/assets/6593a4ff-9a94-4343-ac21-8d03836e4b3d" />
 </p>
 <p>
+<img width="1125" height="637" alt="image" src="https://github.com/user-attachments/assets/d8743e99-de2b-44b3-8580-164677d759c0" />
 
 </p>
 <br />
+<img width="1117" height="628" alt="image" src="https://github.com/user-attachments/assets/5ad98565-b8f6-42ab-ac53-7ba97462ecab" />
 
-<p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
 <p>
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 </p>

@@ -70,12 +70,12 @@ Installation files: (google drive link)
 <br />
 
 <p> 4) Download / Install various files from google drive
-  - PHP Manager for IIS 
-  - Rewrite Module
-  - PHP 7.3.8 (unzip)
-  - VC redist
-  - mySQL
-[[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
+  <p>- PHP Manager for IIS 
+  <p>- Rewrite Module
+  <p>- PHP 7.3.8 (unzip)
+  <p>- VC redist
+  <p>- mySQL
+<p>[[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
 <img width="1194" height="803" alt="image" src="https://github.com/user-attachments/assets/6593a4ff-9a94-4343-ac21-8d03836e4b3d" />
 </p>
 <p>PHP Manager download

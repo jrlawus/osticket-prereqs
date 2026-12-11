@@ -121,8 +121,18 @@ Stop and start the server by right clicking on osTicket-vm
 
 </p>
 <p>9) Install osTicket
-Go to the installation files folder in the google drive and go to osTicket folder and extract all
- 
+<p>Go to the installation files folder in the google drive and unzip the osTicket folder
+<p></p>Copy the “upload” folder into “c:\inetpub\wwwroot”
+<p></p>Within “c:\inetpub\wwwroot”, Rename “upload” to "osTicket" 
+<img width="1117" height="628" alt="image" src="https://github.com/user-attachments/assets/fbf72c58-07f2-4460-b8fd-50d612154d62" />
+
+<p>10) Load the osTIcket site
+<p>After, stop and start the IIS server again like step 8
+<p>Go to sites -> Default -> osTicket
+<p>On the right, click “Browse *:80”
+<img width="1243" height="1356" alt="image" src="https://github.com/user-attachments/assets/a334c638-56db-4f5b-9ddd-3827ed02c910" /> 
+<img width="1911" height="1011" alt="image" src="https://github.com/user-attachments/assets/7cc1f5ee-a653-488a-b90d-0cc2f55cec98" />
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 </p>
 <br />

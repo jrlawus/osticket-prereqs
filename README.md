@@ -32,11 +32,12 @@ You will need to create a virtual machine (VM) in your Microsoft Azure account. 
 </p>
 <br />
 
+2) Access your VM through the Remote Desktop Connection Application
+Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
 <p><img width="2146" height="778" alt="image" src="https://github.com/user-attachments/assets/a4e1d499-919c-4d19-9d36-4d1d580b5132" />
 </p>
 <p>
-2) Access your VM through the Remote Desktop Connection Application
-Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
+
 </p>
 
 
@@ -45,44 +46,39 @@ In the VM, type in the bottom search bar, "control panel", and click "open"
 <img width="1055" height="952" alt="image" src="https://github.com/user-attachments/assets/76240be0-c60b-4f52-a9dd-8c3978205120" />
 </p>
 
-<p>
+<p>Click "Programs"
 <img width="1220" height="727" alt="image" src="https://github.com/user-attachments/assets/9d25d367-5f51-4dc8-b760-2791e76d9c2e" />
 </p>
-<p>
-Click "Programs"
-</p>
-<br />
 
-<p>
+<p>Click "Turn windows features off" 
 <img width="1159" height="684" alt="image" src="https://github.com/user-attachments/assets/d710cb0d-c023-4b1c-abce-ecf7fe8cec2a" />
 </p>
 <p>
-Click "Turn windows features off" 
+
 </p>
 <br />
 
-<p>
+<p> Hover over and click on "Internet Information Services", double click on "World Wide Web Services", "Application Development Features", and check the box to the left of "CGI"
 <img width="1215" height="688" alt="image" src="https://github.com/user-attachments/assets/f71e2089-4b49-4aa5-b77a-916094e16d7c" />
 </p>
 <p>
-Hover over and click on "Internet Information Services", double click on "World Wide Web Services", "Application Development Features", and check the box to the left of "CGI"
 </p>
 <br />
 
-<p>
+<p> When you check CGI you will now be able to host a webpage on your own network. In order to confirm this, type 127.0.0.1 into your web browser. You should see this webpage show up.
 <img width="1269" height="1355" alt="image" src="https://github.com/user-attachments/assets/20edbb12-bc80-4a4b-8068-5be7a62137d9" />
 </p>
 <p>
-When you check CGI you will now be able to host a webpage on your own network. In order to confirm this, type 127.0.0.1 into your web browser. You should see this webpage show up.
+
 </p>
 <br />
 
-<p>
+<p> 4) Download / Install PHP Manager for IIS and Rewrite Module
+[[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
 <img width="1194" height="803" alt="image" src="https://github.com/user-attachments/assets/6593a4ff-9a94-4343-ac21-8d03836e4b3d" />
 </p>
 <p>
-4) Download / Install PHP Manager for IIS and Rewrite Module
-[[(Here is the link to download)]([url](https://drive.google.com/drive/u/1/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER))
+
 </p>
 <br />
 

@@ -21,7 +21,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Windows 11</b> (25H2)
 
 <h2>List of Prerequisites</h2>
-[Installation files](https://drive.google.com/drive/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER?usp=drive_link))
+Installation files [link]([url](https://drive.google.com/drive/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER?usp=drive_link))
 
 <h2>Installation Steps</h2>
 

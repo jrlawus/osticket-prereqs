@@ -21,12 +21,12 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 - Windows 11</b> (25H2)
 
 <h2>List of Prerequisites</h2>
-[Installation files](https://drive.google.com/drive/folders/1Eww-PsyK7apk2_gmd-QhiiyEXznzAoER?usp=drive_link)
+[Installation files](https://drive.google.com/drive/folders/1APMfNyfNzcxZC6EzdaNfdZsUwxWYChf6?dmr=1&ec=wgc-drive-globalnav-goto)
 
 <h2>Installation Steps</h2>
 
 <p>1) Create a Virtual Machine (VM)
-<p>You will need to create a virtual machine (VM) in your Microsoft Azure account. To begin, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, select Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER*. Click review and create at the bottom of the page.
+<p>On the Micorsoft Azure homepage, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, select Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER*. Click review and create at the bottom of the page.
 <img width="1949" height="1271" alt="image" src="https://github.com/user-attachments/assets/93cd93f8-f2b3-4be7-bc45-d339f21c7e39" />
 <p>
 </p>

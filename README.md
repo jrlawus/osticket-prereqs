@@ -26,7 +26,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <h2>Installation Steps</h2>
 
 <p>1) Create a Virtual Machine (VM)
-<p>On the Micorsoft Azure homepage, click on the top search bar and type virtual machine. From there go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, select Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER*. Click review and create at the bottom of the page.
+<p>On the Microsoft Azure homepage, click on the top search bar and type virtual machine. From there, go to create -> virtual machine. Fill in a resource group name, VM name, region, image, & size. For image, select Windows 11 Pro (or Windows 10 Pro) . For size, shoot for one with 4 vCPUs. From there, just fill out a username and password. *MAKE SURE TO SAFELY STORE THIS PASSWORD FOR LATER*. Click review and create at the bottom of the page.
 <img width="1949" height="1271" alt="image" src="https://github.com/user-attachments/assets/93cd93f8-f2b3-4be7-bc45-d339f21c7e39" />
 <p>
 </p>
@@ -34,7 +34,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 
 
 <p>2) Access your VM through the Remote Desktop Connection Application
-<p>Open the remote desktop connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
+<p>Open the Remote Desktop Connection application and connect to your newly created virtual machine. You do this by locating the Public IP address (on the page above) and copying it into the remote desktop application. Fill in the username and password you created in the previous step.
 <p><img width="2146" height="778" alt="image" src="https://github.com/user-attachments/assets/a4e1d499-919c-4d19-9d36-4d1d580b5132" />
 </p>
 <br />
@@ -56,7 +56,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br />
 
 
-<p> Hover over and click on "Internet Information Services", double click on "World Wide Web Services", "Application Development Features", and check the box to the left of "CGI"
+<p> Hover over and click on "Internet Information Services", double-click on "World Wide Web Services", "Application Development Features", and check the box to the left of "CGI"
 <img width="1215" height="688" alt="image" src="https://github.com/user-attachments/assets/f71e2089-4b49-4aa5-b77a-916094e16d7c" />
 </p>
 <br />
@@ -67,7 +67,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 </p>
 <br />
 
-<p> 4) Download / Install various files from google drive
+<p> 4) Download / Install various files from Google Drive
   <p>- PHP Manager for IIS 
   <p>- Rewrite Module
   <p>- PHP 7.3.8 (unzip)
@@ -87,7 +87,7 @@ This tutorial outlines the prerequisites and installation of the open-source hel
 <br />
 
 <p>Create a PHP directory
-<p>Create a folder in the C Drive called PHP. Go to the download files from google drive and unzip the php 7.3.8 folder into this newly created PHP folder
+<p>Create a folder on the C Drive called PHP. Go to the download files from Google Drive and unzip the php 7.3.8 folder into this newly created PHP folder
 <img width="1116" height="628" alt="image" src="https://github.com/user-attachments/assets/46b858c5-adbe-490b-9ff2-5c7058659015" />
 </p>
 <img width="1122" height="630" alt="image" src="https://github.com/user-attachments/assets/c2a9ed01-1eee-4ffa-965d-d0b732e68ddc" />
@@ -109,7 +109,7 @@ Type IIS in the search bar at the bottom of the screen
 <br />
 
 <p>7)Register PHP within IIS
-Hover over to PHP Manager, regisyter new PHP version, then browse over to PHP folder in your C drive made earlier.
+Hover over PHP Manager, register a new PHP version, then browse to the PHP folder you created earlier on your C drive.
 <img width="1907" height="1017" alt="image" src="https://github.com/user-attachments/assets/1c446207-3844-4420-99fd-5aff019bd8e9" />
 <br />
 
@@ -119,16 +119,16 @@ Hover over to PHP Manager, regisyter new PHP version, then browse over to PHP fo
 <br />
 
 <p>8) Reload IIS
-Stop and start the server by right clicking on osTicket-vm
+Stop and start the server by right-clicking on osTicket-vm
 <img width="1902" height="1008" alt="image" src="https://github.com/user-attachments/assets/073c3169-e683-4b27-8e78-49a472c9d66f" />
 <img width="1896" height="1013" alt="image" src="https://github.com/user-attachments/assets/bc4229b9-8289-4d03-b2a9-4f00a89ce8f1" />
 <br />
 
 </p>
 <p>9) Install osTicket
-<p>Go to the installation files folder in the google drive and unzip the osTicket folder
+<p>Go to the installation files folder in the Google Drive and unzip the osTicket folder
 <p></p>Copy the “upload” folder into “c:\inetpub\wwwroot”
-<p></p>Within “c:\inetpub\wwwroot”, Rename “upload” to "osTicket" 
+<p></p>Within “c:\inetpub\wwwroot”, rename “upload” to "osTicket" 
 <img width="1117" height="628" alt="image" src="https://github.com/user-attachments/assets/fbf72c58-07f2-4460-b8fd-50d612154d62" />
 <br />
 
@@ -169,7 +169,7 @@ Stop and start the server by right clicking on osTicket-vm
 <img width="762" height="512" alt="image" src="https://github.com/user-attachments/assets/eb8e81bb-95d8-42a6-b347-99489332c89f" />
 <br />
   
-<p>14) Continue Setting up osTicket in the browser (click Continue)
+<p>14) Continue setting up osTicket in the browser (click Continue)
 <p>Name Helpdesk
 <p>Default email (receives email from customers)
 <img width="1244" height="1352" alt="image" src="https://github.com/user-attachments/assets/0a2178c2-af3d-49c6-a1d9-6158f07235c7" />
